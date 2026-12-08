@@ -7,6 +7,10 @@
   "prHourlyLimit": 2,
   "minimumReleaseAge": "3 days",
   "rangeStrategy": "replace",
+  "lockFileMaintenance": {
+    "enabled": true,
+    "automerge": false
+  },
   "packageRules": [
     {
       "description": "Patch automerge — global default",
