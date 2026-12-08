@@ -1,0 +1,1 @@
+import{Wn as e}from"./index-B9C1-1N2.js";var t=class{constructor(e){this.init=e,this.records=this.init()}static{e(this,`ImperativeState`)}reset(){this.records=this.init()}};export{t};
