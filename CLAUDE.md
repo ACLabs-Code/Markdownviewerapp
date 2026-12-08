@@ -367,6 +367,8 @@ These pin patched versions of transitive dependencies pulled in by `mermaid`. `u
 
 Config: `renovate.json`. Updates are scheduled `before 6am on Monday` (America/Vancouver), so packages showing as outdated midweek are usually just waiting for the schedule. Patch updates automerge; major updates, Electron, VS Code, Playwright, pinned UI libraries (minor/major) and security override minor/major are manual. After merging a PR that touches shared files (e.g. `pnpm-lock.yaml`), other open Renovate PRs need a rebase (tick the rebase checkbox in the PR body). The Dependency Dashboard is issue #10.
 
+`lockFileMaintenance` is enabled (manual merge) to refresh versions already inside their ranges, including transitive ones, which `rangeStrategy: replace` can leave stale. CI audits production dependencies only; run `pnpm audit` without `--prod` to check build tooling.
+
 ## Troubleshooting
 
 ### TypeScript Build Errors After Git Operations
