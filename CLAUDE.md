@@ -355,11 +355,11 @@ pnpm 12 no longer reads `pnpm.overrides` from `package.json` (it warns and ignor
 ```yaml
 overrides:
   lodash-es: '>=4.18.1'
-  dompurify: '>=3.4.17'
-  uuid: '^11.1.1'
+  dompurify: '>=3.5.0'
+  uuid: '^14.0.0'
 ```
 
-These pin patched versions of transitive dependencies pulled in by `mermaid`. `uuid` is capped at 11.x to avoid a major jump; Renovate proposes bumps via the "Security overrides" rules in `renovate.json` (minor/major are manual). Verify with `pnpm audit --audit-level=moderate --prod`.
+These pin patched versions of transitive dependencies pulled in by `mermaid`. `uuid` is capped at 14.x to avoid a major jump; Renovate proposes bumps via the "Security overrides" rules in `renovate.json` (minor/major are manual). Verify with `pnpm audit --audit-level=moderate --prod`.
 
 **Do not use `pnpm audit --ignore`:** since pnpm 12.16.0 it exits non-zero when vulnerabilities remain after ignoring (it used to always exit 0, which silently hid them), and it writes an `auditConfig.ignoreGhsas` block into `pnpm-workspace.yaml`. Fix the vulnerability with an override instead.
 
